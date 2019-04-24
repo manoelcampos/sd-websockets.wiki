@@ -1,3 +1,7 @@
+= A Beginner's Guide to WebSockets (Um Guia de Iniciantes para WebSockets)
+
+https://youtu.be/FmaBZcQzL-Y
+
 = Versões dos browsers que suportam WebSockets
 
 As versões atuais de todos os navegadores populares suportam WebSockets.
