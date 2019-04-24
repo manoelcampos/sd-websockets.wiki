@@ -1,6 +1,7 @@
-= A Beginner's Guide to WebSockets (Um Guia de Iniciantes para WebSockets)
+= Materiais de WebSockets 
 
-https://youtu.be/FmaBZcQzL-Y
+- https://youtu.be/FmaBZcQzL-Y[A Beginner's Guide to WebSockets (Um Guia de Iniciantes para WebSockets)]
+- https://www.ably.io/concepts/websockets[WebSockets - A Conceptual Deep-Dive (WebSockets - Um Mergulho Conceitual)]
 
 = Versões dos browsers que suportam WebSockets
 
@@ -14,3 +15,16 @@ https://caniuse.com/#search=websockets[Esta página] mostra uma lista completa d
 O uso de ponto-e-vírgula em JavaScript é opcional e você pode ficar tentado a eliminar o uso dele, afinal, é uma coisa a menos pra se preocupar. No, devido as inúmeras falhas existentes na linguagem (https://en.wikipedia.org/wiki/JavaScript/[que foi construída em apenas 10 dias] pelo Brendan Eich), não usar ponto-e-vírgula pode lhe trazer surpresas desagradáveis e difíceis de identificar.
 
 Veja o artigo https://flaviocopes.com/javascript-automatic-semicolon-insertion/[Semicolons in JavaScript] para mais detalhes.
+
+= Implementação de WebSocket como definido na RFC (especificação)
+
+Esta https://github.com/websockets/ws[biblioteca] fornece uma implementação de WebSocket
+para aplicações servidoras em Node.js. Implementando o servidor utilizando uma implementação
+que segue a especificação do protocolo permite que bibliotecas externas (como socket.io) não
+sejam exigidas para construir a parte do cliente. Basta usarmos a implementação
+de WebSockets nativamente disponível nos navegadores modernos.
+
+= Artigos sobre Socket.io
+
+- https://socket.io/docs/using-multiple-nodes/[Balanceamento de carga com socket.io]
+- https://dzone.com/articles/socketio-the-good-the-bad-and-the-ugly[Socket.io - the good, the bad and the ugly (Socket.io - o bom, o ruim e o horrível)]
