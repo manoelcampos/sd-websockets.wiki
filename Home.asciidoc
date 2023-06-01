@@ -10,7 +10,7 @@ Mas se a sua base de usuários também usa versões mais antigas dos browsers,
 sua aplicação WebSocket pode não funcionar.
 https://caniuse.com/#search=websockets[Esta página] mostra uma lista completa dos navegadores e versões suportadas.
 
-= 3. Implementação de WebSocket como definido na RFC (especificação)
+= 3. Implementação de WebSocket como definido na RFC (especificação) do protocolo
 
 Esta https://github.com/websockets/ws[biblioteca] fornece uma implementação de WebSocket
 para aplicações servidoras em Node.js. Implementando o servidor utilizando uma implementação
