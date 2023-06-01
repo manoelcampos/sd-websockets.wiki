@@ -20,7 +20,7 @@ de WebSockets nativamente disponível nos navegadores modernos.
 
 = 4. Artigos sobre Socket.io
 
-- https://socket.io/docs/using-multiple-nodes/[Using multiple nodes (Balanceamento de carga com socket.io)]
+- https://socket.io/docs/v4/using-multiple-nodes[Using multiple nodes (Balanceamento de carga com socket.io)]
 - https://dzone.com/articles/socketio-the-good-the-bad-and-the-ugly[Socket.io - the good, the bad and the ugly (Socket.io - o bom, o ruim e o horrível)]
 - https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681[Scaling a realtime chat app on AWS using Socket.io, Redis, and AWS Fargate]
 
